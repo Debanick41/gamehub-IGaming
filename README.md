@@ -1,18 +1,29 @@
-# React + Vite
+# GameHub Frontend 🎮
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Frontend for **GameHub**, a MERN-stack iGaming web app built with **React + Vite**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- User Login / Register
+- JWT Authentication
+- Protected Routes
+- Wallet Balance Display
+- Slots Game
+- Aviator Game
+- Admin Dashboard
+- Auto Logout on Token Expiry
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- React Router
+- Context API
+- JavaScript
+- CSS
 
-## Expanding the ESLint configuration
+## Install & Run
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# Frontend-IGaming
-# gamehub-IGaming
+```bash
+npm install
+npm run dev
